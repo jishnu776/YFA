@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youth Football Academy | Building Champions</title>
+    <style>
+        /* BRAND COLOR PALETTE & VARIABLES */
+        :root {
+            --green-dark: #0A321A;
+            --green-bright: #124E2A;
+            --gold-premium: #D4AF37;
+            --gold-light: #F3E5AB;
+            --beige-bg: #F5EFEB;
+            --text-dark: #222222;
+            --text-light: #FFFFFF;
+        }
+
+        /* GLOBAL STYLES */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--beige-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* HEADER SECTION */
+        header {
+            background-color: var(--green-dark);
+            border-bottom: 4px solid var(--gold-premium);
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header img {
+            max-width: 160px;
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        header h1 {
+            color: var(--text-light);
+            font-size: 2.2rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        header p {
+            color: var(--gold-premium);
+            font-size: 1.1rem;
+            font-style: italic;
+            font-weight: 600;
+            letter-spacing: 2px;
+            margin-top: 5px;
+        }
+
+        /* HERO / REGISTER BAR */
+        .hero-bar {
+            background: linear-gradient(135deg, var(--green-bright), var(--green-dark));
+            color: var(--text-light);
+            padding: 30px 0;
+            text-align: center;
+            border-bottom: 2px solid var(--gold-premium);
+        }
+
+        .hero-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .hero-item h2 {
+            font-size: 1.8rem;
+            color: var(--gold-premium);
+        }
+
+        .hero-item p {
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        .cta-btn {
+            background-color: var(--gold-premium);
+            color: var(--green-dark);
+            padding: 15px 35px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 5px;
+            text-transform: uppercase;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+            transition: 0.3s ease;
+        }
+
+        .cta-btn:hover {
+            background-color: var(--text-light);
+            color: var(--green-dark);
+            transform: translateY(-2px);
+        }
+
+        /* SECTION STYLING */
+        section {
+            padding: 60px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            color: var(--green-dark);
+            margin-bottom: 40px;
+            text-transform: uppercase;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background-color: var(--gold-premium);
+            margin: 10px auto 0 auto;
+        }
+
+        /* PILLARS / COACHING FEATURES */
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 25px;
+        }
+
+        .pillar-card {
+            background-color: var(--text-light);
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            border-top: 5px solid var(--green-bright);
+            transition: 0.3s;
+        }
+
+        .pillar-card:hover {
+            transform: translateY(-5px);
+            border-top-color: var(--gold-premium);
+        }
+
+        .pillar-card h3 {
+            color: var(--green-dark);
+            margin-bottom: 12px;
+            font-size: 1.4rem;
+        }
+
+        /* ABOUT COACH SECTION */
+        .about-coach {
+            background-color: var(--green-dark);
+            color: var(--text-light);
+        }
+
+        .about-coach .section-title {
+            color: var(--text-light);
+        }
+
+        .coach-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .coach-badge {
+            background-color: var(--gold-premium);
+            color: var(--green-dark);
+            padding: 8px 20px;
+            font-weight: bold;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        .coach-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            width: 100%;
+            margin-top: 30px;
+        }
+
+        .stat-box {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 6px;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .stat-box h4 {
+            color: var(--gold-premium);
+            font-size: 1.6rem;
+            margin-bottom: 5px;
+        }
+
+        /* FOOTER / CONTACT INFO */
+        footer {
+            background-color: #111111;
+            color: #999999;
+            text-align: center;
+            padding: 40px 0;
+            border-top: 4px solid var(--gold-premium);
+        }
+
+        footer h2 {
+            color: var(--text-light);
+            margin-bottom: 10px;
+        }
+
+        .phone-link {
+            color: var(--gold-premium);
+            font-size: 2rem;
+            font-weight: bold;
+            text-decoration: none;
+            display: inline-block;
+            margin: 15px 0;
+            transition: 0.2s;
+        }
+
+        .phone-link:hover {
+            color: var(--text-light);
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 768px) {
+            header h1 { font-size: 1.8rem; }
+            .hero-grid { flex-direction: column; gap: 25px; }
+            .section-title { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <img src="logo.png" alt="Youth Football Academy Logo">
+            <h1>Youth Football Academy</h1>
+            <p>Defining the Future of Football</p>
+        </div>
+    </header>
+
+    <div class="hero-bar">
+        <div class="container hero-grid">
+            <div class="hero-item">
+                <h2>AGE GROUPS</h2>
+                <p>5 to 15 Years Old</p>
+            </div>
+            <div class="hero-item">
+                <h2>LIMITED SEATS</h2>
+                <p>Enroll Today!</p>
+            </div>
+            <a href="tel:7204733956" class="cta-btn">Register Now</a>
+        </div>
+    </div>
+
+    <section>
+        <div class="container">
+            <h2 class="section-title">What We Aim For</h2>
+            <div class="pillars-grid">
+                
+                <div class="pillar-card">
+                    <h3>Expert Coaching</h3>
+                    <p>Experienced coaches dedicated to building elite, strong football foundations from the ground up.</p>
+                </div>
+
+                <div class="pillar-card">
+                    <h3>Skill Development</h3>
+                    <p>Focused individual growth covering Technical mastery, Tactical understanding, and Physical & Mental training.</p>
+                </div>
+
+                <div class="pillar-card">
+                    <h3>Discipline & Character</h3>
+                    <p>We pride ourselves on building true champions both on the field and off the field.</p>
+                </div>
+
+                <div class="pillar-card">
+                    <h3>Teamwork & Confidence</h3>
+                    <p>Fostering an environment where we are stronger together, pushing to get better every single day.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="about-coach">
+        <div class="container">
+            <h2 class="section-title">Meet Your Head Coach</h2>
+            <div class="coach-content">
+                <span class="coach-badge">AIFF D Licensed Coach</span>
+                <p style="font-size: 1.2rem; max-width: 700px; margin-bottom: 20px;">
+                    With a robust background both on the pitch executing elite tactical development and behind the scenes running elite programs as an Operations Manager, I bring comprehensive expertise to help every child reach their maximum athletic potential.
+                </p>
+                
+                <div class="coach-stats">
+                    <div class="stat-box">
+                        <h4>3.5+ Years</h4>
+                        <p>Coaching Experience</p>
+                    </div>
+                    <div class="stat-box">
+                        <h4>350 - 400+</h4>
+                        <p>Kids Successfully Trained</p>
+                    </div>
+                    <div class="stat-box">
+                        <h4>KSFA League</h4>
+                        <p>Trained Competitors for U-11 & U-13</p>
+                    </div>
+                    <div class="stat-box">
+                        <h4>Tournament Champions</h4>
+                        <p>Led and Won Multiple U-15 Trophies</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <h2>For More Information</h2>
+            <p>Get in touch with us to lock in your child's spot today.</p>
+            <a href="tel:7204733956" class="phone-link">📞 7204733956</a>
+            <p style="margin-top: 20px; font-size: 0.85rem;">&copy; 2026 Youth Football Academy. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
